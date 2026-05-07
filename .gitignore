@@ -1,0 +1,43 @@
+# =========================
+# 🚨 SECRETS & KEYS (NEVER UPLOAD)
+# =========================
+serviceAccountKey.json
+backend/serviceAccountKey.json
+.env
+*.env
+
+# =========================
+# 🧠 AI MODELS & LARGE FILES
+# =========================
+# GitHub blocks files over 100MB. It's best practice not to upload models.
+*.keras
+*.h5
+counterfeit_detector.keras
+backend/counterfeit_detector.keras
+
+# =========================
+# 📁 PYTHON / BACKEND JUNK
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+
+# =========================
+# 📁 NODE / FRONTEND JUNK
+# =========================
+node_modules/
+frontend/node_modules/
+dist/
+build/
+.npm/
+
+# =========================
+# 🖼️ USER GENERATED CONTENT
+# =========================
+# Ignores generated images but keeps the empty folders structure
+backend/master_logos/*
+!backend/master_logos/.gitkeep
+backend/static/qrs/*
+!backend/static/qrs/.gitkeep
